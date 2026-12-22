@@ -1,0 +1,6 @@
+{
+  "name": "Smart Bangladesh Digital Portal — ICT Division",
+  "description": "নতুন বছর ২০২৭ উইন্টার ক্যাম্পেইন — সকল সিম গ্রাহকের জন্য ৫০ GB ফ্রি ইন্টারনেট যাচাই ও শেয়ার পোর্টাল।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
